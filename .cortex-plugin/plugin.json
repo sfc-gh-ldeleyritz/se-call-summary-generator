@@ -1,0 +1,8 @@
+{
+  "name": "se-call-summary-generator",
+  "version": "1.0.0",
+  "description": "Generate structured call summaries from meeting transcripts: TL;DR, decisions, action items, key points, and next steps.",
+  "author": { "name": "Louise De Leyritz", "url": "https://github.com/sfc-gh-ldeleyritz" },
+  "skills": "skills",
+  "hooks": "hooks/hooks.json"
+}
